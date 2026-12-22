@@ -1,5 +1,11 @@
 # GhostRunSA
 
+> [!IMPORTANT]
+> **This repository has been archived.** GhostRunSA development has moved to
+> [xYamii/GhostRun](https://github.com/xYamii/GhostRun).
+> Visit the new repository for current documentation, releases and issue tracking.
+> The instructions below cover the archived version.
+
 Race with up to eight players in GTA San Andreas 1.0 US. Each runner plays
 their own game and sees the others as collisionless ghosts. Record runs
 offline, race on a LAN or use a relay to play with friends over the Internet.
